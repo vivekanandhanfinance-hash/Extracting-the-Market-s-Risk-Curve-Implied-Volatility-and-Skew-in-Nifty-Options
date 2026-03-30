@@ -1,0 +1,2 @@
+# Extracting-the-Market-s-Risk-Curve-Implied-Volatility-and-Skew-in-Nifty-Options
+This project analyzes the IV structure of Nifty options for short term (1-M), medium term (3-M) and far maturity contract (6-M). By extracting the implied volatility from market prices using Black Scholes framework, the analysis reveals a transition from short term downside risk concentration to a more balanced long-term uncertainty distribution. 
